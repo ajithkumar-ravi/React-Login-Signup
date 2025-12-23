@@ -1,0 +1,110 @@
+
+.container{
+    /* background: linear-gradient(red,blue); */
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    margin-top: 50px;
+    background: #fff;
+    padding-bottom: 30px;
+    width: 600px;
+    height: 600px;
+    border-radius: 10px;
+
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 9px;
+    width: 100%;
+    margin-top: 30px;
+}
+
+.text{
+    font-size: 30px;
+    font-weight: bold;
+    color: blueviolet;
+}
+
+.underline{
+    width: 60px;
+    height: 4px;
+    background: blueviolet;
+    border-radius: 8px;
+}
+
+.inputs{
+    margin-top: 55px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.input{
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 500px;
+    height: 80px;
+    background-color: #eaeaea;
+    border-radius: 8px;
+}
+
+.input img {
+    margin: 0px 30px;
+}
+
+.input input{
+    height: 50px;
+    width: 400px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: gray;
+    font-size: 19px;
+}
+
+.forgot-password{
+    padding-left: 60px;
+    color: gray;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.forgot-password span{
+    cursor: pointer;
+    color: #000;
+}
+.forgot-password span:hover{
+    cursor: pointer;
+    color: gray;
+}
+
+.sumbit-container{
+    display: flex;
+    gap: 30px;
+    margin: 50px auto;
+}
+
+.submit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blueviolet;
+    color: white;
+    width: 110px;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 700px;
+    
+}
+
+.gray{
+    background: rgb(202, 200, 200);
+    color: gray;
+
+}
